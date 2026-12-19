@@ -12,7 +12,7 @@
     "uptimeYear": "100.00%",
     "time": 319,
     "timeDay": 167,
-    "timeWeek": 276,
+    "timeWeek": 305,
     "timeMonth": 275,
     "timeYear": 296,
     "dailyMinutesDown": {}
@@ -22,17 +22,17 @@
     "url": "https://k3s.g11s.cc/WeatherForecast",
     "icon": "https://icons.duckduckgo.com/ip3/k3s.g11s.cc.ico",
     "slug": "k3s-weather-forecast",
-    "status": "down",
-    "uptime": "55.63%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "status": "up",
+    "uptime": "55.61%",
+    "uptimeDay": "54.78%",
+    "uptimeWeek": "93.54%",
+    "uptimeMonth": "98.51%",
     "uptimeYear": "96.18%",
-    "time": 408,
-    "timeDay": 377,
-    "timeWeek": 641,
-    "timeMonth": 562,
-    "timeYear": 492,
+    "time": 411,
+    "timeDay": 849,
+    "timeWeek": 804,
+    "timeMonth": 601,
+    "timeYear": 495,
     "dailyMinutesDown": {
       "2025-12-28": 1243,
       "2025-12-27": 1440,
@@ -59,7 +59,7 @@
       "2026-11-08": 401,
       "2026-11-14": 478,
       "2026-11-13": 150,
-      "2026-12-19": 0
+      "2026-12-19": 651
     }
   },
   {
@@ -75,7 +75,7 @@
     "uptimeYear": "99.94%",
     "time": 124,
     "timeDay": 84,
-    "timeWeek": 92,
+    "timeWeek": 98,
     "timeMonth": 97,
     "timeYear": 123,
     "dailyMinutesDown": {
@@ -100,7 +100,7 @@
     "uptimeYear": "100.00%",
     "time": 197,
     "timeDay": 236,
-    "timeWeek": 212,
+    "timeWeek": 239,
     "timeMonth": 202,
     "timeYear": 192,
     "dailyMinutesDown": {}
@@ -118,7 +118,7 @@
     "uptimeYear": "99.99%",
     "time": 278,
     "timeDay": 120,
-    "timeWeek": 238,
+    "timeWeek": 229,
     "timeMonth": 229,
     "timeYear": 269,
     "dailyMinutesDown": {
