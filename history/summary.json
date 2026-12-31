@@ -22,13 +22,13 @@
     "url": "https://k3s.g11s.cc/WeatherForecast",
     "icon": "https://icons.duckduckgo.com/ip3/k3s.g11s.cc.ico",
     "slug": "k3s-weather-forecast",
-    "status": "up",
-    "uptime": "55.92%",
-    "uptimeDay": "100.00%",
+    "status": "down",
+    "uptime": "55.93%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "98.51%",
     "uptimeYear": "98.96%",
-    "time": 419,
+    "time": 420,
     "timeDay": 407,
     "timeWeek": 466,
     "timeMonth": 576,
@@ -48,7 +48,8 @@
       "2026-11-08": 401,
       "2026-11-14": 478,
       "2026-11-13": 150,
-      "2026-12-19": 651
+      "2026-12-19": 651,
+      "2026-12-31": 0
     }
   },
   {
